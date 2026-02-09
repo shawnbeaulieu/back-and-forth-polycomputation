@@ -4143,7 +4143,7 @@ def MD_VibrSP_ConstV_Yfixed_DiffK(gate,
     stiffies = []
 
     output_nudge = 0
-
+    ws = 512
     for nt in np.arange(Nt):
 
         x_history.append(x)
